@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weekly To-Do List</title>
+  <link rel="stylesheet" href="to-do-list.css">
+</head>
+<body>
+
+  <h1>🗓️ Weekly To-Do List</h1>
+
+  <div class="controls">
+    <select id="day-select">
+      <option value="mon">Monday</option>
+      <option value="tue">Tuesday</option>
+      <option value="wed">Wednesday</option>
+      <option value="thu">Thursday</option>
+      <option value="fri">Friday</option>
+      <option value="sat">Saturday</option>
+      <option value="sun">Sunday</option>
+    </select>
+    <input type="text" id="task-input" placeholder="Enter task">
+    <button onclick="addTask()">➕</button>
+  </div>
+
+  <div class="week-grid">
+    <div class="day-column" id="mon"><h2>Mon</h2></div>
+    <div class="day-column" id="tue"><h2>Tue</h2></div>
+    <div class="day-column" id="wed"><h2>Wed</h2></div>
+    <div class="day-column" id="thu"><h2>Thu</h2></div>
+    <div class="day-column" id="fri"><h2>Fri</h2></div>
+    <div class="day-column" id="sat"><h2>Sat</h2></div>
+    <div class="day-column" id="sun"><h2>Sun</h2></div>
+  </div>
+
+  <script src="to-do-list.js"></script>
+</body>
+</html>
